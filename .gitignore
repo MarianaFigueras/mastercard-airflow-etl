@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Logs / outputs
+*.log
+log_*.txt
+desglose_descuentos_*.xlsx
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+Thumbs.db
