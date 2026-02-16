@@ -34,7 +34,7 @@ El proceso está orquestado con \*\*Apache Airflow\*\*, ejecutándose de forma r
 
 \### Extract
 
-\- Lectura de PDFs de liquidaciones Mastercard
+\- Lectura de PDFs de liquidaciones de tc
 
 \- Extracción de texto completo con `pdfplumber`
 
