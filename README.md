@@ -2,7 +2,7 @@
 
 
 
-Pipeline ETL automatizado para procesar liquidaciones de Mastercard en formato PDF, transformar la información financiera y generar archivos .xlsx listos para análisis contable y carga en SAP.
+Pipeline ETL automatizado para procesar liquidaciones de tarjetas de credito en formato PDF, transformar la información financiera y generar archivos .xlsx listos para análisis contable y carga en SAP.
 
 
 
@@ -14,7 +14,7 @@ El proceso está orquestado con \*\*Apache Airflow\*\*, ejecutándose de forma r
 
 >  
 
-> Los archivos PDF y Excel incluidos en este repositorio contienen \*\*datos ficticios / anonimizados\*\*, creados exclusivamente para demostrar la arquitectura y el funcionamiento del pipeline.  
+> Los archivos PDF y .xlsx incluidos en este repositorio contienen \*\*datos ficticios / anonimizados\*\*, creados exclusivamente para demostrar la arquitectura y el funcionamiento del pipeline.  
 
 > No contienen información real de empresas ni operaciones comerciales.
 
@@ -74,7 +74,7 @@ El proceso está orquestado con \*\*Apache Airflow\*\*, ejecutándose de forma r
 
 
 
-mastercard-airflow-etl/
+card-airflow-etl/
 
 │
 
@@ -186,7 +186,7 @@ extract → transform → load
 
 | ---------------------------- | -------------------------------------------- |
 
-| `LIQUIDACIONES\_MASTER/\*.pdf` | Liquidaciones Mastercard (PDFs de ejemplo)   |
+| `LIQUIDACIONES\_MASTER/\*.pdf` | Liquidaciones de tc (PDFs de ejemplo)   |
 
 | `locales.xlsx`               | Dimensión de locales                         |
 
